@@ -1,0 +1,65 @@
+.things-section {
+  min-height: 100vh;
+}
+
+.things-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.thing-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 150px;
+  height: 150px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.thing-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 30px var(--accent-glow);
+  background: rgba(255, 42, 95, 0.15);
+  border-color: rgba(255, 42, 95, 0.4);
+}
+
+.thing-image-wrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.thing-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thing-label {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-12 {
+  margin-bottom: 48px;
+}
+
+.mt-8 {
+  margin-top: 32px;
+}

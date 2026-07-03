@@ -1,0 +1,39 @@
+.floating-hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1; /* Below content but above background */
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -50px;
+  animation-name: float-up;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  filter: drop-shadow(0 0 10px rgba(255, 100, 150, 0.5));
+}
+
+@keyframes float-up {
+  0% {
+    transform: translateY(0) rotate(0deg) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--opacity, 0.4);
+  }
+  50% {
+    transform: translateY(-50vh) rotate(180deg) scale(1.2);
+  }
+  90% {
+    opacity: var(--opacity, 0.4);
+  }
+  100% {
+    transform: translateY(-110vh) rotate(360deg) scale(0.8);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,37 @@
+.note-section {
+  background: radial-gradient(circle at right center, rgba(160, 73, 245, 0.05), transparent 50%);
+}
+
+.note-panel {
+  padding: 48px;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.note-content {
+  margin-top: 32px;
+}
+
+.note-text {
+  font-size: 1.5rem;
+  line-height: 1.6;
+  font-style: italic;
+  font-weight: 300;
+  margin-bottom: 32px;
+  color: var(--text-primary);
+}
+
+.edit-mode {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.note-textarea {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 150px;
+}

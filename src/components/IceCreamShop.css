@@ -1,0 +1,100 @@
+.icecream-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, rgba(255, 182, 193, 0.1), transparent 70%);
+}
+
+.shop-content {
+  position: relative;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 60px 40px;
+  background: rgba(255, 235, 238, 0.1);
+  border-top: 15px solid #ffb6c1; /* Awning simulation */
+}
+
+.shop-awning {
+  width: 100%;
+  height: 30px;
+  background: repeating-linear-gradient(
+    45deg,
+    #ffb6c1,
+    #ffb6c1 20px,
+    #ffffff 20px,
+    #ffffff 40px
+  );
+  border-radius: 10px 10px 0 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.flavors-container {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.flavor-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 16px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 160px;
+}
+
+.flavor-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.flavor-card.selected {
+  border-color: var(--flavor-color);
+  box-shadow: 0 0 20px var(--flavor-color);
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.05);
+}
+
+.flavor-image-wrapper {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.flavor-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.flavor-name {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.mb-8 {
+  margin-bottom: 32px;
+}
+
+.treat-message {
+  margin-top: 48px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-family: var(--font-romantic);
+  color: var(--text-primary);
+  background: rgba(255, 42, 95, 0.2);
+  padding: 16px 32px;
+  border-radius: 50px;
+}
